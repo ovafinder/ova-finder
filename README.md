@@ -2,7 +2,9 @@
 
 Darmowy program na Windows 10 i 11, który szuka używanych rzeczy i powiadamia o nowych ofertach.
 
-**[Pobierz najnowszą wersję](https://github.com/krzysztofszyszka88-ops/ova-finder/releases/latest/download/Ova-Finder-Setup.exe)**
+**[Strona programu](https://judaszz323.github.io/ova-finder/)**
+
+**[Pobierz najnowszą wersję](https://github.com/judaszz323/ova-finder/releases/latest/download/Ova-Finder-Setup.exe)**
 
 - Szuka na OLX, Vinted, Allegro, Allegro Lokalnie, eBay, Sprzedajemy.pl i innych stronach, bez licytacji.
 - Pokazuje zdjęcia, ceny i oferty podobne lub opłacalne.
