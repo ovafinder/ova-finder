@@ -30,7 +30,8 @@ draw();
 // instalacja
 const app=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true,ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1);
 if(!app&&!get('ova-pozniej',false)){
- if(ios){const o=el('ol');['Dotknij przycisku udostępniania (kwadrat ze strzałką w górę). Jeśli go nie widać, najpierw dotknij „…”.','Wybierz „Do ekranu początkowego”.','Dotknij „Dodaj”.'].forEach(x=>o.append(el('li','',x)));$('it').replaceChildren(o);$('in').hidden=false}
+ if(/FBAN|FBAV|FB_IAB|Instagram|Messenger|Snapchat|musical_ly|TikTok/i.test(ua)){$('it').replaceChildren(el('p','','Ta przeglądarka nie potrafi dodać ikony. Dotknij „…” w rogu i wybierz otwarcie w '+(ios?'Safari':'Chrome')+'.'));$('in').hidden=false}
+ else if(ios){const o=el('ol');['Dotknij przycisku udostępniania (kwadrat ze strzałką w górę). Jeśli go nie widać, najpierw dotknij „…”.','Wybierz „Do ekranu początkowego”.','Dotknij „Dodaj”.'].forEach(x=>o.append(el('li','',x)));$('it').replaceChildren(o);$('in').hidden=false}
  addEventListener('beforeinstallprompt',e=>{e.preventDefault();$('it').replaceChildren(el('p','','Będzie miał własną ikonę i otworzy się bez paska przeglądarki.'));$('ib').hidden=false;$('in').hidden=false;$('ib').onclick=async()=>{$('in').hidden=true;await e.prompt()}});
 }
 $('il').onclick=()=>{$('in').hidden=true;put('ova-pozniej',true)};
